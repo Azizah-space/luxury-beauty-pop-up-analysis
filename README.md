@@ -2,7 +2,7 @@
  
 > A Business Intelligence case study of 2,133 global luxury beauty pop-up events: where revenue comes from, what is linked to sell-through, and which common KPIs can mislead.
  
-🔗 **[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmMxZmUyNDUtOWIxNC00ODM5LTk4ZTAtYWZlYzM1ZWU5M2FkIiwidCI6IjljY2U2ZmE0LThlMzktNDVhMC04ZTA4LWM1Y2FjMzNmY2ExYiJ9)** &nbsp;|&nbsp; 📄 **[Presentation Deck](PopUp%20Events%20Analysis.pdf)** &nbsp;|&nbsp; 🗄️ **[SQL Scripts]([sql/](https://github.com/Azizah-space/luxury-beauty-pop-up-analysis/tree/main/sql)**
+🔗 **[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmMxZmUyNDUtOWIxNC00ODM5LTk4ZTAtYWZlYzM1ZWU5M2FkIiwidCI6IjljY2U2ZmE0LThlMzktNDVhMC04ZTA4LWM1Y2FjMzNmY2ExYiJ9)** &nbsp;|&nbsp; 📄 **[Presentation Deck](PopUp%20Events%20Analysis.pdf)** &nbsp;|&nbsp; 🗄️ **[SQL Scripts](https://github.com/Azizah-space/luxury-beauty-pop-up-analysis/tree/main/sql)**
  
 ![Executive Overview](dashboard-screenshots/Executive%20Overview.png)
  
